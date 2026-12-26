@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "systemd-cgroup-memory-cap-cli"
+version = "1.0.0"
+readme = "README.md"
+requires-python = ">=3.9"
+description = "Systemd_Cgroup_Memory_Cap_CLI"
+[project.scripts]
+systemd-cgroup-memory-cap-cli = "systemd_cgroup_memory_cap_cli:main"
+[project.urls]
+Homepage = "https://github.com/Spaceman4u42/Systemd_Cgroup_Memory_Cap_CLI"
+Storefront = "https://Spaceman4u42.github.io"
+Funding = "https://paypal.me/JonathanDurbin111"
+Sponsor = "https://github.com/sponsors/Spaceman4u42"
